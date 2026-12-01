@@ -1,0 +1,55 @@
+# Carta de agradecimiento a las y los intérpretes del 48º FIMNME
+# La lee cartas/agradecimiento-interpretes/genera.py. *texto* va en cursivas.
+# Las cifras son las de la numeralia (conf_prensa/numeralia.md).
+
+lugar_fecha: Ciudad de México, diciembre de 2026
+
+destinatario:
+  - A las y los intérpretes del 48º Foro Internacional de Música Nueva Manuel Enríquez
+  - Presente
+
+saludo: "Estimadas y estimados colegas:"
+
+parrafos:
+  - >-
+    Con los conciertos de *Ecos del Foro* en Ocotlán y en Oaxaca concluye la 48ª
+    edición del Foro Internacional de Música Nueva Manuel Enríquez. A nombre de la
+    Coordinación Nacional de Música y Ópera del Instituto Nacional de Bellas Artes
+    y Literatura, quiero expresarles mi más profundo agradecimiento por su talento,
+    su entrega y su compromiso con la música de nuestro tiempo. El Foro existe
+    gracias a quienes dan voz a las obras: ustedes son quienes convierten la
+    partitura en una experiencia compartida.
+  - >-
+    Gracias a su trabajo, esta edición alcanzó cifras que nos llenan de orgullo:
+    47 conciertos en 10 ciudades de 9 entidades del país, de la Sala Principal del
+    Palacio de Bellas Artes al Jardín Escénico, y de Xalapa, Morelia, Monterrey y
+    Mérida a Acapulco, Guadalajara, San Luis Potosí y Oaxaca. En sus atriles
+    sonaron 258 obras de 192 compositoras y compositores de 31 países, con 107
+    estrenos: 49 mundiales y 58 en México. Más de la mitad de las obras son de
+    autoras y autores mexicanos, y cerca de una tercera parte, de compositoras;
+    104 fueron escritas de 2020 a la fecha.
+  - >-
+    Este año celebramos, además, el centenario de Manuel Enríquez, fundador del
+    Foro. Su música se escuchó en 14 conciertos, entre ellos la integral de sus
+    cinco cuartetos de cuerda, y el *Coloquio Enríquez | 100* reunió a amistades,
+    colegas e intérpretes para pensar su legado. La convocatoria pública de
+    intérpretes recibió 73 postulaciones y sumó al programa a agrupaciones y
+    solistas de distintas generaciones y regiones. En total, más de sesenta
+    orquestas, ensambles, solistas y directores dieron vida a esta edición.
+  - >-
+    Sé que detrás de cada concierto hay meses de estudio, ensayos, montajes
+    complejos y, muchas veces, el desafío de dar vida a obras que nadie había
+    escuchado antes. Su generosidad con las y los compositores, con los equipos
+    técnicos y con el público hizo posible un Foro vivo, diverso y exigente, fiel
+    al espíritu de Manuel Enríquez.
+  - >-
+    Les reitero nuestra gratitud y les extiendo la invitación a seguir
+    construyendo juntos este espacio. Será un gusto contar con ustedes en las
+    próximas ediciones del Foro.
+
+despedida: Atentamente,
+
+firmante: José María Serralde Ruiz
+cargo:
+  - Coordinador Nacional de Música y Ópera
+  - Instituto Nacional de Bellas Artes y Literatura
