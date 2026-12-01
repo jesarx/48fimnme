@@ -1,0 +1,45 @@
+% Membrete de las cartas del 48º FIMNME: logotipo y nombre del Foro a la
+% izquierda y la Coordinación Nacional de Música y Ópera a la derecha.
+% Lo compila cartas/agradecimiento-interpretes/genera.py (desde la raíz del
+% repositorio, por las rutas de las fuentes y los logotipos).
+\documentclass{article}
+\usepackage[paperwidth=170mm, paperheight=17mm, margin=0pt]{geometry}
+\pagestyle{empty}
+
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\newcommand{\rutafuentes}{automatizacion/fuentes/}
+\setmainfont{NotoSans}[
+  Path=\rutafuentes, Extension=.ttf,
+  UprightFont=*-Regular, BoldFont=*-Bold,
+  FontFace={sb}{n}{*-SemiBold}, Numbers=Lining
+]
+\newcommand{\seminegrita}{\fontseries{sb}\selectfont}
+
+\usepackage{xcolor}
+\usepackage{luacolor}
+\definecolor{colorlogo}{HTML}{E6AE78}   % logotipo del Foro (dorado)
+\definecolor{verdeoscuro}{HTML}{172B20}
+\definecolor{acento}{HTML}{2F7F59}
+
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\input{automatizacion/plantilla/logo-48.tex}
+\input{automatizacion/plantilla/logo-cnmo-horizontal.tex}
+
+\begin{document}
+\begin{tikzpicture}[remember picture, overlay]
+  \node[anchor=north west, inner sep=0pt] (logo)
+    at ($(current page.north west)+(0mm,-1mm)$) {\logofimnme{12mm}{colorlogo}};
+  \node[anchor=north west, inner sep=0pt, align=left, font=\fontsize{8}{8.6}\selectfont]
+    at ($(logo.north east)+(2.2mm,0.2mm)$) {%
+      {\color{verdeoscuro}FORO INTERNACIONAL}\\
+      {\color{verdeoscuro}DE MÚSICA NUEVA}\\
+      {\seminegrita\color{verdeoscuro}MANUEL ENRÍQUEZ}\\[0.4mm]
+      {\fontsize{6.2}{7}\selectfont\color{acento}48ª EDICIÓN · 2026}};
+  \node[anchor=east, inner sep=0pt]
+    at ($(current page.north east)+(-2mm,-7mm)$) {\logocnmohorizontal{38mm}{verdeoscuro}};
+  \draw[colorlogo, line width=0.6pt]
+    ($(current page.south west)+(0,0.6mm)$) -- ($(current page.south east)+(0,0.6mm)$);
+\end{tikzpicture}
+\end{document}

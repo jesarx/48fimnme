@@ -120,6 +120,7 @@ python3 postales/genera.py   # solo las postales de los eventos
 postales/abono/compila.sh    # solo la postal del abono
 python3 newsletter/genera.py # solo el boletín por correo
 conf_prensa/genera.sh        # solo el PDF de la numeralia (las cifras se editan en conf_prensa/numeralia.md)
+python3 cartas/agradecimiento-interpretes/genera.py  # la carta de agradecimiento a las y los intérpretes (Word)
 python3 video/genera.py      # solo el video promocional (ver video/README.md)
 ```
 
@@ -259,6 +260,7 @@ y `python3 newsletter/genera.py` para el boletín) y hacer el zip. Más detalles
 | `postales/abono/` | Postal para la venta del abono (concierto inaugural y de clausura; los precios son por ambos conciertos); sale, como las demás, en `postales/png`, `jpg`, `pdf` e `idml`. Sus textos están en `postales/abono/abono.tex`: si cambian esos conciertos en el Markdown, hay que cambiarlos ahí (el sitio web toma de ahí los precios del abono). |
 | `newsletter/` | Boletín por correo para participantes y amistades (invitación, cifras, inauguración y clausura con el abono, Coloquio y programación día por día, con la CNMO y la pleca de Cultura e INBAL al pie): HTML, versión para pegar en Outlook en la web y `.eml` para Outlook de escritorio, generados de los datos del sitio. Cómo enviarlo: `newsletter/README.md`. |
 | `conf_prensa/` | Numeralia para la conferencia de prensa: cifras del Foro, personas compositoras (por género y nacionalidad), obras y estrenos, intérpretes, convocatorias y tabulador de pagos. La fuente es `numeralia.md` (cifras escritas a mano, contadas del Markdown y de las bases de las convocatorias, que no están en el repositorio); `genera.sh` hace el PDF con `numeralia.latex`. |
+| `cartas/` | Cartas del Foro en Word. `agradecimiento-interpretes/`: carta de agradecimiento a las y los intérpretes, firmada por el Coordinador Nacional de Música y Ópera; el texto está en `carta.yaml` y `genera.py` arma el .docx con el membrete del Foro y de la CNMO y la pleca de Cultura e INBAL. |
 | `video/` | Video promocional para redes (9:16, unos 30 s, sin música): `guion.yaml` (escenas, textos y los videos de los ensambles), `genera.py` (Pillow y ffmpeg) y, en `clips/`, los videos de los ensambles. Mientras no hay videos, cada espacio muestra una foto y la etiqueta «ESPACIO PARA VIDEO». |
 | `automatizacion/plantilla/fimnme.latex` | Diseño: página, tipografía, colores, portada, divisorias, encabezados, fichas, índices. |
 | `automatizacion/fimnme.lua` | Convierte la estructura del Markdown en las macros del diseño. |
